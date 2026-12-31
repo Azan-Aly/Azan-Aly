@@ -103,11 +103,13 @@ I am a Full-Stack Developer and Architect with a huge love for **Next.js (App Ro
 
 <!-- Thought of the Day (auto-updated daily by .github/workflows/update-quote.yml) -->
 ## <p align="center">🌟 Tʜᴏᴜɢʜᴛ ᴏғ ᴛʜᴇ Dᴀʏ 🌟</p>
+
 <!--STARTS_HERE_QUOTE_CARD-->
 <p align="center">
-    <img src="https://readme-daily-quotes.vercel.app/api?author=Zig%20Ziglar&quote=It%20is%20your%20attitude%2C%20not%20your%20aptitude%2C%20that%20determines%20your%20altitude.&theme=dark&bg_color=220a28&author_color=ffeb95&accent_color=c56a90">
+    <img src="https://readme-daily-quotes.vercel.app/api?author=John%20Wooden&quote=Consider%20the%20rights%20of%20others%20before%20your%20own%20feelings%2C%20and%20the%20feelings%20of%20others%20before%20your%20own%20rights.&theme=dark&bg_color=220a28&author_color=ffeb95&accent_color=c56a90">
 </p>
 <!--ENDS_HERE_QUOTE_CARD-->
+
 
 <!-- Contact -->
 ## <p align="center">🤝 Cᴏɴɴᴇᴄᴛ Wɪᴛʜ Mᴇ 🤝</p>
