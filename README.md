@@ -61,7 +61,7 @@ I am a Full-Stack Developer and Architect with a huge love for **Next.js (App Ro
       <h3 align="center">Gɪᴛʜᴜʙ Sᴛᴀᴛs</h3>
       <p align="center">
         <a href="https://github.com/Azan-Aly" target="_blank" rel="noopener noreferrer">
-          <img src="https://github-readme-stats.vercel.app/api?username=Azan-Aly&count_private=true&show_icons=true&theme=nightowl&bg_color=0,000000,441350&title_color=c56a90&text_color=ffffff&icon_color=ffeb95&rank_icon=github&hide=prs,issues,contribs&show=reviews,prs_merged,prs_merged_percentage" alt="GitHub Stats" />
+          <img src="https://github-stats-extended.vercel.app/api?username=Azan-Aly&count_private=true&show_icons=true&theme=nightowl&bg_color=0,000000,441350&title_color=c56a90&text_color=ffffff&icon_color=ffeb95&rank_icon=github&hide=prs,issues,contribs&show=reviews,prs_merged,prs_merged_percentage" alt="GitHub Stats" />
         </a>
       </p>
     </td>
@@ -79,7 +79,7 @@ I am a Full-Stack Developer and Architect with a huge love for **Next.js (App Ro
       <h3 align="center">Lᴀᴛᴇsᴛ Pʀᴏᴊᴇᴄᴛ</h3>
       <p align="center">
         <a href="https://github.com/Azan-Aly/Azan-Aly" target="_blank" rel="noopener noreferrer">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=Azan-Aly&repo=Azan-Aly&theme=nightowl&show_owner=true&bg_color=0,000000,441350&title_color=c56a90&text_color=ffffff&icon_color=ffeb95" alt="Latest Project" />
+          <img src="https://github-stats-extended.vercel.app/api/pin/?username=Azan-Aly&repo=Azan-Aly&theme=nightowl&show_owner=true&bg_color=0,000000,441350&title_color=c56a90&text_color=ffffff&icon_color=ffeb95" alt="Latest Project" />
         </a>
       </p>
     </td>
@@ -87,7 +87,7 @@ I am a Full-Stack Developer and Architect with a huge love for **Next.js (App Ro
       <h3 align="center">Tᴏᴘ Lᴀɴɢᴜᴀɢᴇs</h3>
       <p align="center">
         <a href="https://github.com/Azan-Aly" target="_blank" rel="noopener noreferrer">
-          <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Azan-Aly&layout=compact&langs_count=6&theme=nightowl&bg_color=0,000000,441350&title_color=c56a90&text_color=ffffff" alt="Top Languages" />
+          <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Azan-Aly&layout=compact&langs_count=6&theme=nightowl&bg_color=0,000000,441350&title_color=c56a90&text_color=ffffff" alt="Top Languages" />
         </a>
       </p>
     </td>
