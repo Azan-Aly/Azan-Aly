@@ -20,7 +20,7 @@ I am a Full-Stack Developer and Architect with a huge love for **Next.js (App Ro
 -  Engineering fluid, cross-platform mobile apps using **React Native**.
 -  Building secure **Node.js & Express** APIs with JWT authentication.
 -  Contributing to Open Source.
--  Visit my [Portfolio](https://muhammadazanali.pages.dev) or check out my [Resume](./resume.pdf) for more details about me.
+-  Visit my [Portfolio](https://muhammadazanali.pages.dev) or check out my [Resume](./myResume.pdf) for more details about me.
 
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=Azan-Aly&label=Profile%20views&color=770677&style=flat-square" alt="Profile views" />
